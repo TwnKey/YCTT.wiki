@@ -1,7 +1,7 @@
 ##### Summary
 * [What you need before starting](#what-you-need-before-starting) 
 * [Generalities](#generalities) 
-* [Unpacking the .na/.ni archives using ysext](#unpacking-the-.na/.ni-archives-using-ysext)   
+* [Unpacking the .na/.ni archives using ysext](#unpacking-the-nani-archives-using-ysext)   
 * [Changing the font to add new characters](#changing-the-font-to-add-new-characters)   
 * [Rebuild the data_ys2.na archive to insert your font in game](#rebuild-the-data_ys2.na-archive-to-insert-your-font-in-game) 
 * [Taking care of the DLL: translating new strings in the exe file](#taking-care-of-the-DLL:-translating-new-strings-in-the-exe-file)  
