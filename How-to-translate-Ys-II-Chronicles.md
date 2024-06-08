@@ -2,15 +2,21 @@
 
 
 # What you need before starting
-To translate the game you need:
+
+To translate the game, you need:
 - The game (Ys II Chronicles)
 - [This set of tools: YCTT](https://github.com/TwnKey/YCTT/releases/download/v1.0/YCTT.v1.0.zip)
 - [OpenOffice Calc](https://www.openoffice.org/download/index.html)
+
 # Generalities
+
 Most of the game files are contained within `Ys II/release/data_ys2.na`.
 You need "ysext" to extract it (see inside YCTT). The archive contains a modified version of ysext written by Luigi Auriemma for Ys I/II/Origin.
+
 The script (scenario, NPC names, etc) is contained in `Ys II/release/ys2_libre.ys2` and is extractable/reinsertable using "YsIIScenaTool".
+
 The font used by the game is located at `data_ys2.na/INIT/FONT_16.SKI`. "YsIFontConverter" is used to convert a .ttf file (TrueType font file) into FONT_16.SKI (or any .SKI file).
+
 Finally, I provide a "as generic as possible" dll file called `dinput8.dll` that is used to translate as many strings in the game code as possible (for example, the "NEW GAME" that appears on the title screen)
 
 # Unpacking the .na/.ni archives using ysext
@@ -61,7 +67,7 @@ Please take care of these file transfers **before** doing anything else.
 To reinsert your new font file, replace the older one in the data folder, then navigate to bin/ysext and run `2 - insert_files.bat`. 
 
 <p align="center">
-  <img src="https://github.com/TwnKey/YCTT/assets/69110695/679f5d51-0dec-4639-88dd-399d69e53853" width="600" height=auto>
+  <img src="https://github.com/TwnKey/YCTT/assets/69110695/679f5d51-0dec-4639-88dd-399d69e53853" width="500" height=auto>
 </p>
 
 It should have generated new .na/.ni files: replace the original ones that are located in `Ys II/release`.
@@ -71,7 +77,7 @@ It should have generated new .na/.ni files: replace the original ones that are l
 Now, let's deal with the DLL. 
 
 <p align="center">
-  <img src="https://github.com/TwnKey/YCTT/assets/69110695/20610d9c-51d4-42d9-9d2c-84c87bd9ffc9" width="600" height=auto>
+  <img src="https://github.com/TwnKey/YCTT/assets/69110695/20610d9c-51d4-42d9-9d2c-84c87bd9ffc9" width="500" height=auto>
 </p>
 
 Navigate to `ExeTranslateDLL/translation/` and open `strings.csv`. There is one line at present, `"NEW GAME","test",0,"","shift-jis_custom"`. By changing test into something else, you can change the translation of NEW GAME. 
@@ -94,15 +100,14 @@ It will generate a file called `to_translate.csv`. Open it with OpenOffice Calc.
 **WARNING: The first time the script is extracted, the document will be encoded in SHIFT-JIS!!** You have to select SHIFT-JIS when opening it **ONLY THE FIRST** TIME with Open Office.
 
 <p align="center">
-  <img src="https://github.com/TwnKey/YCTT/assets/69110695/f3b935fa-19f3-4968-b8cb-f54e84823213" width="600" height=auto>
+  <img src="https://github.com/TwnKey/YCTT/assets/69110695/f3b935fa-19f3-4968-b8cb-f54e84823213" width="500" height=auto>
 </p> 
 
 When open, you can read the whole script in the second column. You add your translation in the third column next to the cell you want to translate.
 
 <p align="center">
-  <img src="https://github.com/TwnKey/YCTT/assets/69110695/c23f33f0-9bf8-4070-acac-9973d41ad8eb" width="600" height=auto>
+  <img src="https://github.com/TwnKey/YCTT/assets/69110695/c23f33f0-9bf8-4070-acac-9973d41ad8eb" width="250" height=auto>
 </p> 
-![21](https://github.com/TwnKey/YCTT/assets/69110695/00e13747-fdfa-471b-a4c7-7a1f29903fa5)
 
 Finally, when all changes are done, select "Save As" and before proceeding, make sure to tick the "Edit filter settings":
 
@@ -127,15 +132,15 @@ It will generate a new ys2_libre.ys2 file that needs to be put inside `Ys II/rel
 And with that, you are ready to launch the game.
 
 # Launching the game
-![10](https://github.com/TwnKey/YCTT/assets/69110695/0c127508-0acf-47d3-a965-8d63fb92733e)
 
 Actually there is one last thing to know: once you run the game, a popup will appear telling you that the translation was updated:
 <p align="center">
   <img src="https://github.com/TwnKey/YCTT/assets/69110695/0c127508-0acf-47d3-a965-8d63fb92733e" width="500" height=auto>
 </p> 
-It only happens if you run the game without "Ys II/translation/ys2_plus.csv", as the DLL will generate this file to save time for the next launch. Indeed, it takes time to find all the strings that the DLL needs to translate. Anyway, if you need to add new translation for new strings in the .exe, just remove the ys2_plus.csv, add your new translations inside strings.csv, and relaunch the game to regenerate Ys II/translation/ys2_plus.csv".
+It only happens if you run the game without `Ys II/translation/ys2_plus.csv`, as the DLL will generate this file to save time for the next launch. Indeed, it takes time to find all the strings that the DLL needs to translate. Anyway, if you need to add new translations for new strings in the .exe, just remove the `Ys II/translation/ys2_plus.csv`, add your new translations inside strings.csv, and relaunch the game to regenerate `Ys II/translation/ys2_plus.csv`.
 
 The second time you run the game, it should load instantly, and TADA!
+
 <p align="center">
   <img src="https://github.com/TwnKey/YCTT/assets/69110695/945d7165-2f52-4526-bf91-e42dff099098" width="500" height=auto>
 </p>  
