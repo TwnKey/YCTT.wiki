@@ -85,5 +85,46 @@ When open, you can read the whole script in the second column. You add your tran
 <p align="center">
   <img src="https://github.com/TwnKey/YCTT/assets/69110695/c23f33f0-9bf8-4070-acac-9973d41ad8eb" width="600" height=auto>
 </p> 
+![21](https://github.com/TwnKey/YCTT/assets/69110695/00e13747-fdfa-471b-a4c7-7a1f29903fa5)
 
+Finally, when all changes are done, select "Save As" and before proceeding, make sure to tick the "Edit filter settings":
+<p align="center">
+  <img src="https://github.com/TwnKey/YCTT/assets/69110695/00e13747-fdfa-471b-a4c7-7a1f29903fa5" width="500" height=auto>
+</p> 
+Then, **VERY IMPORTANT**, apply the same settings as below:
+<p align="center">
+  <img src="https://github.com/TwnKey/YCTT/assets/69110695/c4f9f293-b34b-4240-8179-71e3b460decb" width="500" height=auto>
+</p> 
+Once the document is saved, your CSV is ready to be processed by the tool and reinjected in the .ys2 file.
+To do so, just run the `reinsert.bat` file. (if need be, edit this .bat file to change the paths of your files accordingly).
+<p align="center">
+  <img src="https://github.com/TwnKey/YCTT/assets/69110695/8def9a6b-1896-4044-b174-974177073812" width="500" height=auto>
+</p> 
+It will generate a new ys2_libre.ys2 file that needs to be put inside `Ys II/release`, replacing the older one.
+And with that, you are ready to launch the game.
+
+# Launching the game
+![10](https://github.com/TwnKey/YCTT/assets/69110695/0c127508-0acf-47d3-a965-8d63fb92733e)
+
+Actually there is one last thing to know: once you run the game, a popup will appear telling you that the translation was updated:
+<p align="center">
+  <img src="https://github.com/TwnKey/YCTT/assets/69110695/0c127508-0acf-47d3-a965-8d63fb92733e" width="500" height=auto>
+</p> 
+It only happens if you run the game without "Ys II/translation/ys2_plus.csv", as the DLL will generate this file to save time for the next launch. Indeed, it takes time to find all the strings that the DLL needs to translate. Anyway, if you need to add new translation for new strings in the .exe, just remove the ys2_plus.csv, add your new translations inside strings.csv, and relaunch the game to regenerate Ys II/translation/ys2_plus.csv".
+
+The second time you run the game, it should load instantly, and TADA!
+<p align="center">
+  <img src="https://github.com/TwnKey/YCTT/assets/69110695/945d7165-2f52-4526-bf91-e42dff099098" width="500" height=auto>
+</p>  
+Your .exe strings should be translated.
+
+You can also verify that the script was correctly changed:
+<p align="center">
+  <img src="https://github.com/TwnKey/YCTT/assets/69110695/cd69517c-1169-4df1-ac57-2aa876c3f84b" width="500" height=auto>
+</p> 
+Note that the names of the characters will not be translated unless you leave the area and come see them again.
+
+# More information
+
+As of right now, Ys II Chronicles was never fan translated and there could be several things missing (especially the images). I do not know if I will work on them. If you encounter a problem with YCTT, let me know, I might help. You can also contact other teams translating the game and ask for their help as well.
 
